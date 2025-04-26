@@ -4,8 +4,8 @@
   "description": "",
   "main": "server.js",
   "scripts": {
-    "start": "nodemon app.js",
-    "dev": "nodemon server.js"
+    "start": "node init && nodemon app.js",
+    "dev": "node init && nodemon server.js"
   },
   "author": "",
   "license": "ISC",
